@@ -1,0 +1,208 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo h2 {
+    font-size: 28px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+.links {
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+    margin-left: 80px;
+}
+.links li {
+    color: #5a5a5a;
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+.links li:first-child {
+    color: #43826F;
+}
+.links li:hover {
+    color: #43826F;
+}
+.cart {
+    margin-left: auto;
+    cursor: pointer;
+    position: relative;
+    font-size: 24px;
+}
+.cart::after {
+    content: '3';
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #e63946;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-section {
+    position: relative;
+    height: 550px;
+    background: linear-gradient(to right, #1a4d3e 0%, #1a4d3e 50%, #2d5f4f 100%);
+    display: flex;
+    overflow: hidden;
+}
+.hero-content {
+    width: 50%;
+    padding: 80px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 2;
+}
+.hero-content h1 {
+    color: white;
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.hero-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 16px;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+.btn-primary {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 14px 32px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.btn-primary:hover {
+    background-color: white;
+    color: #1a4d3e;
+}
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    padding: 14px 32px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.btn-secondary:hover {
+    background-color: white;
+    color: #1a4d3e;
+}
+.hero-image {
+    width: 100%;
+    height: 100%;
+    position:absolute;
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    object-position: center;
+}
+.products-section {
+    padding: 80px 60px;
+    background-color: white;
+    text-align: center;
+}
+.products-section h2 {
+    font-size: 42px;
+    color: #1a5b4a;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.products-section .description {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+.products-section .description span {
+    text-decoration: underline;
+    text-decoration-color: #43826F;
+    text-decoration-thickness: 2px;
+}
+.products-grid {
+    display: flex;
+    gap: 40px;
+    margin-top: 60px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.product-card {
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid white;
+}
+
+.product-card img{
+  border-radius: 30px;
+  transition: transform 0.3s ease; /* Yumuşak geçiş */
+}
+
+.product-card img:hover {
+  transform: scale(1.02);
+  filter: brightness(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.product-card h3 {
+    color: #43826F;
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.product-card .price {
+    color: #1a1a1a;
+    font-size: 20px;
+    font-weight: 700;
+}
+.features-section {
+    background-color: #f8f8f8;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.feature {
+    text-align: center;
+}
+.feature h3 {
+    font-size: 20px;
+    color: #1a4d3e;
+    font-weight: 700;
+}
+.feature:hover{
+  cursor: pointer;
+}
